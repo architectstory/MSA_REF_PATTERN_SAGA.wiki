@@ -8,7 +8,7 @@
 
   - [3. Git 소스 다운로드](https://github.com/architectstory/MSA_REF_PATTERN_SAGA/wiki/1.3.-Git-Source-Download) 
 
-  - [4. 프로젝트 실행](https://github.com/architectstory/MSA_REF_PATTERN_SAGA/wiki/1.3.-Git-Source-Download) 
+  - [4. 프로젝트 실행](https://github.com/architectstory/MSA_REF_PATTERN_SAGA/wiki/1.4.-Project-%EC%8B%A4%ED%96%89) 
 
 * [실습코드 작성](https://github.com/architectstory/MSA_REF_PATTERN_SAGA/wiki/2.%EC%8B%A4%EC%8A%B5%EC%BD%94%EB%93%9C)
 
